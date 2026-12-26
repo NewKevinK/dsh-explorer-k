@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Windows 11 Explorer",
+    "description": "A Windows 11-style file explorer in the left sidebar: folder/file tabs, breadcrumbs, drag & drop uploads, image/PDF/video/text viewers, Office-to-PDF, WinRAR compression, and .bat/.cmd execution.",
+    "detail": "docs/DETAIL.md"
+  }
+}

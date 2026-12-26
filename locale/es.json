@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Explorador Windows 11",
+    "description": "Un explorador de archivos estilo Windows 11 en la barra lateral: pestañas de carpetas y archivos, breadcrumbs, subida por arrastrar y soltar, visores de imágenes/PDF/video/texto, conversión Office a PDF, compresión WinRAR y ejecución de .bat/.cmd.",
+    "detail": "docs/DETAIL.md"
+  }
+}

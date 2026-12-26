@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-plugin-win11-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Windows 11-style file explorer in the DSH left sidebar: folder/file tabs, breadcrumbs, drag & drop uploads, image/PDF/video/text viewers, Office-to-PDF, WinRAR compression, and .bat/.cmd execution.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NewKevinK/dsh-explorer-k.git"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "esbuild": "^0.25.0",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.8.0",
+    "typescript": "^5.7.0",
+    "xlsx": "^0.18.5"
+  }
+}

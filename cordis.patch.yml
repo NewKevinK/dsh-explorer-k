@@ -1,0 +1,3 @@
+- insert:
+    - id: win11-explorer
+      name: '@local/dsh-plugin-win11-explorer'
