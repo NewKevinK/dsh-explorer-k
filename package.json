@@ -10,7 +10,7 @@
     "url": "git+https://github.com/NewKevinK/dsh-explorer-k.git"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-rc.2"
   },
   "exports": {
     ".": "./index.js",

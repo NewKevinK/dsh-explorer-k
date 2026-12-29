@@ -19,7 +19,7 @@ Full behavior details and the security model live in [docs/DETAIL.md](docs/DETAI
 ## Requirements
 
 - **Windows** — the plugin uses `cmd.exe`, PowerShell, and Win32 COM.
-- **DeepSeek Harness 0.3.x** (`engines.dsh: ^0.3.0-rc.4`).
+- **DeepSeek Harness 0.4.x** (`engines.dsh: ^0.4.0-rc.2`).
 - Optional, each unlocking one feature family:
   - **WinRAR** — `.rar` creation and `.rar`/`.7z` extraction.
   - **7-Zip** — `.7z` extraction without WinRAR.
